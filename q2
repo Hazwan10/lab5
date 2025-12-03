@@ -1,0 +1,53 @@
+<?php
+$students = [
+    [
+        'name' => 'Hazwan',
+        'program' => 'BIW',
+        'age' => 22
+    ],
+    [
+        'name' => 'Asyraf',
+        'program' => 'BIS',
+        'age' => 20
+    ],
+    [
+        'name' => 'Hashim',
+        'program' => 'BIT',
+        'age' => 24
+    ]
+];
+?>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Table</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Program</th>
+        <th>Age</th>
+    </tr>
+
+    <?php foreach ($students as $s) : ?>
+        <tr>
+            <td><?php echo $s['name']; ?></td>
+            <td><?php echo $s['program']; ?></td>
+            <td><?php echo $s['age']; ?></td>
+        </tr>
+    <?php endforeach; ?>
+
+</table>
+
+</body>
+</html>
